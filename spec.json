@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/paint-the-town-red",
+  "tagPrefix": "s",
+  "sources": [ { "github": "Reeyuki/PttrWebport", "ref": "main" } ],
+  "patch": {
+    "index.html": [
+      ["const baseUrl = \"https://cdn.jsdelivr.net/gh/reeyuki/pttrwebport@main/\";", "const baseUrl = \"\";"]
+    ]
+  },
+  "pages": ["index.html"],
+  "home": ["^Build/[^/]+\\.(js|json)$", "^TemplateData/"]
+}
