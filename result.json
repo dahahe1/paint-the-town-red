@@ -1,0 +1,14 @@
+{
+ "repo": "dahahe1/paint-the-town-red",
+ "home": "aaf40c068efecd0d27336a6609f3716141f3adc1",
+ "entry": "https://cdn.jsdelivr.net/gh/dahahe1/paint-the-town-red@aaf40c068efecd0d27336a6609f3716141f3adc1/index.html",
+ "shards": {
+  "s00": "aaf40c068efecd0d27336a6609f3716141f3adc1",
+  "s01": "6ed7ba20bb5c3414a5f5b7a47522bde2c39a2a1b",
+  "s02": "f9dd0d8353fa6fffea0a6eb74823c62f733694c2",
+  "s03": "d056e4d74634842761884b2dfab3b49b22eff19a",
+  "s04": "e929a89b2e2913914f3978e0a6b6df2e49a7b9f8"
+ },
+ "bytes": 135381414,
+ "plan": "49721da9f0eed40ec6425e92c5a6d950a930f2a019a35daff2dd384ad6b82ed2"
+}
